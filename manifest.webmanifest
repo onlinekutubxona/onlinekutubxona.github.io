@@ -1,0 +1,22 @@
+{
+  "id": "/",
+  "name": "Онлайн Кутубхона",
+  "short_name": "Кутубхона",
+  "description": "Ўзбек тилидаги исломий китоблар",
+  "lang": "uz-Cyrl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0f2140",
+  "theme_color": "#0f2140",
+  "categories": ["books", "education"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Китобларим", "url": "/kitoblarim/" },
+    { "name": "Қидириш", "url": "/qidiruv/" }
+  ]
+}
