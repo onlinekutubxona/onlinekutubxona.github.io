@@ -1,0 +1,1 @@
+var e={oxirgi:null,joylar:{},oqish:{},tugagan:{},saqlangan:{},belgilar:[]};function t(t){try{return JSON.parse(localStorage.getItem(t)??`null`)??structuredClone(e[t])}catch{return structuredClone(e[t])}}function n(e,t){try{localStorage.setItem(e,JSON.stringify(t))}catch{}}var r=(e,t)=>{try{localStorage.setItem(e,t)}catch{}};export{n,r,t};
