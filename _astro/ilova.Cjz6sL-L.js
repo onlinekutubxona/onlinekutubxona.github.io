@@ -1,0 +1,1 @@
+var e=typeof location>`u`?``:location.origin,t=globalThis;function n(e,n=``){t.IlovaAndroid?t.IlovaAndroid.ayt(e,n):t.webkit?.messageHandlers?.ilova?.postMessage({ish:e,qiymat:n})}var r=e=>new Promise(r=>{t.javob=r,n(e)});export{r as n,n as r,e as t};

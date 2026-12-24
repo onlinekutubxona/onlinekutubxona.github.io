@@ -1,0 +1,1 @@
+import"./ilova.Cjz6sL-L.js";var e=(e,t)=>{try{localStorage.setItem(e,t)}catch{}},t={oxirgi:null,joylar:{},oqish:{},tugagan:{},saqlangan:{},belgilar:[],eslatma:null};function n(e){try{return JSON.parse(localStorage.getItem(e)??`null`)??structuredClone(t[e])}catch{return structuredClone(t[e])}}function r(t,n){e(t,JSON.stringify(n))}var i=(t,n)=>e(t,n);export{r as n,i as r,n as t};

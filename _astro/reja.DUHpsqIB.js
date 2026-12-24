@@ -1,0 +1,3 @@
+var e=864e5,t=2*e,n=t=>Date.UTC(t.getFullYear(),t.getMonth(),t.getDate())/e;function r({now:e,from:r,last:i,quotes:a}){let o=new Date(r),s=[];for(let r=1;s.length<20;r++){let c=new Date(o.getFullYear(),o.getMonth(),o.getDate()+3*r,19),l=c.getTime();if(l<=e)continue;if(i&&r%2&&l-e>t){s.push({at:l,title:`Ўқишда қолган жойингиз`,text:i.chapter&&i.chapter!==i.book?`«${i.book}»
+${i.chapter}`:`«${i.book}»`,url:i.url});continue}let u=(r+Math.floor(r/2))%a.length,d=n(c),[f,p]=a[u],[m,h]=p[d%p.length];s.push({at:l,title:`Бугунги иқтибос: ${f}`,text:`${m}
+${h}`,url:`/?kun=${d}&iqtibos=${u}#kunlik`})}return s}export{r as n,n as t};
