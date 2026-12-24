@@ -1,1 +1,0 @@
-import{r as e}from"./oqilgan.BmLzQsrz.js";var t=document.querySelector(`.korildi`);for(let n of t?.querySelectorAll(`[data-url]`)??[])fetch(n.dataset.url).then(e=>e.ok?e.json():{count:``}).then(({count:r})=>{let i=Number(String(r).replace(/\D/g,``));i&&(n.querySelector(`b`).textContent=n.dataset.text.replace(`{n}`,e(i)),n.hidden=t.hidden=!1)}).catch(()=>{});
